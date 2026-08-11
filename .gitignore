@@ -1,0 +1,45 @@
+# Node / Vite
+node_modules/
+dist/
+build/
+.vite/
+
+# Environment files (contain API keys)
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Tests / coverage
+coverage/
+coverage-*
+
+# SSL / keys / certs
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+
+# Secrets / credentials
+*.secret
+credentials
+.aws/
+.ssh/
+
+# Misc
+*.tgz
